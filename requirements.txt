@@ -2,7 +2,9 @@ pandas
 numpy
 scikit-learn
 nltk
-streamlit
+streamlit>=1.50.0
 matplotlib
 seaborn
 joblib
+
+
